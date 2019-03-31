@@ -41,3 +41,5 @@ $(document).ready(function () {
 This script first includes the three modules from the solution.  They will all be injected into the page in order.  The next section includes the script to be executed on load of the document.  This script does a simple update using the Common utilities module, checking whether a field element is null or empty.  The methods are static so there is no need to instantiate the value before using.
 
 The next section attaches Validators to various field elements on the page.  This is a sample of some date validators and linking null checks to the values of other fields.
+
+Your Portal element specific scripts can be managed within the element script blocks, or you can leverage the Web Template model for more complex scripts or those intended for reuse.  
