@@ -23,7 +23,7 @@ The folder breakdown for your project is flexible.  One model is to build a fold
 
 For this iteration, the Visual Studio solution and project include the single folder scripts but follows a simple naming convention for clarity.  Each TypeScript file is named with the prefix according to its content and a suffix corresponding to the type of Portal record to which it will be deployed.  For example: 
 
-Script - Common Utilities - Web Template.ts
+`Script - Common Utilities - Web Template.ts`
 
 This TypeScript content is Script and it will be deployed as a Web Template.
 
