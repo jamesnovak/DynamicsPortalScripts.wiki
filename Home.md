@@ -6,8 +6,7 @@ For some details on the Dynamics Portals Validators, please see the following po
 
 Please see the related pages for more details on this repository:
 
-[Project Setup](https://github.com/jamesnovak/DynamicsPortalScripts/wiki/Project-Setup)
-
-[Shared Script Deployment](https://github.com/jamesnovak/DynamicsPortalScripts/wiki/Shared-Script-Deployment)
+* [Project Setup](https://github.com/jamesnovak/DynamicsPortalScripts/wiki/Project-Setup)
+* [Shared Script Deployment](https://github.com/jamesnovak/DynamicsPortalScripts/wiki/Shared-Script-Deployment)
 
 Please Watch this project for additional updates on the Wiki and the shared modules.
